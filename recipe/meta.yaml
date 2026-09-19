@@ -9,7 +9,7 @@ source:
   sha256: 5edad4cb0f43c7372aeaa84e7294283e8db6e2fff97df6b2d7133e879b6c075f
 
 build:
-  number: 0
+  number: 1
   script:
     - export CARGO_NET_GIT_FETCH_WITH_CLI=true
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
